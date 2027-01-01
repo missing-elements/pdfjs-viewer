@@ -72,12 +72,12 @@
     "@vitest/browser-playwright": "^5.1.2",
     "esbuild": "^0.28.2",
     "fflate": "^0.8.4",
-    "html-minifier-terser": "^7.2.0",
+    "html-minifier-terser": "^8.0.0",
     "jsdom": "^31.3.0",
     "playwright": "^1.66.1",
     "terser": "^5.51.4",
     "typescript": "^7.1.2",
-    "vite": "^8.4.5",
+    "vite": "^8.4.6",
     "vitest": "^5.1.2"
   },
   "dependencies": {
